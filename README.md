@@ -1,12 +1,3 @@
----
-license: mit
-title: Power Agent
-sdk: gradio
-emoji: 🚀
-colorFrom: red
-colorTo: indigo
-short_description: Multimodal agent with a wide range of tools.
----
 
 # Power Agent 🚀
 
